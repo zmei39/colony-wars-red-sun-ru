@@ -84,7 +84,7 @@
 
 ### Способ 1: через Delta Patcher (Windows / Linux)
 
-1. Скачайте нужный `.xdelta`-патч и соответствующий ему `.cue`-файл из раздела **Releases**.
+1. Скачайте архив `Colony_Wars_Red_Sun_USA_SLUS-00866_RU_v1.0.zip` из раздела **Releases** и распакуйте его.
 2. Откройте **Delta Patcher** (подойдет обычный или Lite).
 3. В поле **Original file** выберите ваш оригинальный `Colony Wars - Red Sun (USA).bin`.
 4. В поле **XDelta patch** выберите скачанный `.xdelta`-файл нужного издания.
