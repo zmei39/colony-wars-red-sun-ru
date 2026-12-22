@@ -1,4 +1,5 @@
 # Colony Wars: Red Sun (PS1) - Русская локализация v1.0
+[![Telegram](https://img.shields.io/badge/Telegram-zmei39__ru-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zmei39_ru)
 
 Неофициальный перевод игры **Colony Wars: Red Sun** для PlayStation 1 на русский язык. За основу взят чистый американский образ NTSC-U (**SLUS-00866**, 60 Гц, без защиты LibCrypt).
 
